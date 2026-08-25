@@ -1,0 +1,38 @@
+# Simulation outputs
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+
+# Icarus Verilog compiled simulation
+*.vvp
+a.out
+
+# Synthesis / implementation
+*.log
+*.jou
+*.str
+
+# Vivado generated files
+.vivado/
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.gen/
+*.sim/
+
+# Generated synthesis/checkpoint files
+*.dcp
+*.bit
+*.bin
+*.ltx
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# MAC specific
+.DS_Store

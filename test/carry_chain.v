@@ -23,15 +23,15 @@ module test_adder;
     reg [2:0] tmp;
 
     begin
-      expected_c[0] = t_cin;
 
-      tmp = {1'b0, t_a[1:0]} + {1'b0, t_b[1:0]} + expected_c[0];
+      tmp = {1'b0, t_a[1:0]} + {1'b0, t_b[1:0]} + t_cin;
+      expected_c[0] = tmp[2];
+
+      tmp = {1'b0, t_a[3:2]} + {1'b0, t_b[3:2]} + expected_c[0];
       expected_c[1] = tmp[2];
 
-      tmp = {1'b0, t_a[3:2]} + {1'b0, t_b[3:2]} + expected_c[1];
+      tmp = {1'b0, t_a[5:4]} + {1'b0, t_b[5:4]} + expected_c[1];
       expected_c[2] = tmp[2];
-
-      tmp = {1'b0, t_a[5:4]} + {1'b0, t_b[5:4]} + expected_c[2];
       expected_c[3] = tmp[2];
 
       // applying inputs

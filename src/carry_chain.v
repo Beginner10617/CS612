@@ -4,7 +4,6 @@ module carry_chain(
   input cin,
   output [3:0] c
 );
-  assign c[0] = cin;
   wire [2:0] P;
   wire [2:0] G;
   wire P_star;

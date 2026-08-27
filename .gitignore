@@ -36,3 +36,6 @@ a.out
 
 # MAC specific
 .DS_Store
+
+# python
+__pycache__

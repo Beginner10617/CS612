@@ -5,14 +5,15 @@ parameter width = 258;
   output [width-1:0] sum;
   output cout;
 
-  wire [(width/6)*4-1:0] ctemp;
+  wire [(width/6)*4:0] ctemp;
   assign cout = ctemp[(width/6)*4-1];
+  assign ctemp[0] = cin;
   
   carry_chain carry_init(
     .a(a[5:0]),
     .b(b[5:0]),
     .cin(cin),
-    .c(ctemp[3:0])
+    .c(ctemp[4:1])
   );
 
   genvar i;
@@ -21,8 +22,8 @@ parameter width = 258;
     carry_chain carry_gen(
       .a(a[i+5:i]),
       .b(b[i+5:i]),
-      .cin(ctemp[(i/6)*4-1]),
-      .c(ctemp[(i/6)*4+3:(i/6)*4])
+      .cin(ctemp[(i/6)*4]),
+      .c(ctemp[(i/6)*4+4:(i/6)*4+1])
     );
   end
   endgenerate

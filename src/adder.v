@@ -33,7 +33,7 @@ module adder(
 
   LUT6_2 #(
     .INIT(64'hA596965ACC3333CC)
-  ) lut_c1 (
+  ) lut_c3 (
     .I0(b[5]),
     .I1(b[4]),
     .I2(a[5]),

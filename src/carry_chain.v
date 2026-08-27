@@ -2,7 +2,7 @@ module carry_chain(
   input [5:0] a,
   input [5:0] b,
   input cin,
-  output [3:0] c,
+  output [3:0] c
 );
   assign c[0] = cin;
   wire [2:0] P;

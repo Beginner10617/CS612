@@ -48,6 +48,11 @@ module test_skip_adder;
         end
         else begin
             $display("PASS");
+            $display("a      = %h", t_a);
+            $display("b      = %h", t_b);
+            $display("cin    = %b", t_cin);
+            $display("got    = %h, %b", sum, cout);
+            $display("expect = %h, %b", expected_sum, expected_cout);
         end
     end
 endtask

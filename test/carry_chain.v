@@ -52,6 +52,11 @@ module test_adder;
         end
         else begin
             $display("PASS");
+            $display("a      = %b", t_a);
+            $display("b      = %b", t_b);
+            $display("cin    = %b", t_cin);
+            $display("got    = %b", c);
+            $display("expect = %b", expected_c);
         end
     end
 endtask

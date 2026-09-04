@@ -18,7 +18,7 @@ parameter width = 258;
 
   genvar i;
 
-  generate for(i = 6; i < width; i = i + 6) begin;
+  generate for(i = 6; i < width; i = i + 6) begin
     carry_chain carry_gen(
       .a(a[i+5:i]),
       .b(b[i+5:i]),

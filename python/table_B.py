@@ -12,7 +12,7 @@ if __name__ == "__main__":
     for i in range(8):
         p_s = P_star(i)
         INIT = p_s * (1 << i) + INIT
-        print(f"{p_s}\t{binary(i, 3)}")
+        print(f"{int(p_s)}\t{binary(i, 3)}")
     bINIT = binary(INIT, 64)
-    print(f"INIT = 64'b{bINIT}")
+    #   print(f"INIT = 64'b{bINIT}")
     print(f"INIT = 64'h{hexadecimal(bINIT, 16)}")
